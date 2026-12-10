@@ -7,7 +7,7 @@ export default defineConfig({
   server: {
     proxy: {
       "/api": {
-        target: "https://homlyhub-8.onrender.com",
+        target: "https://homelyhub-yskt.onrender.com",
         changeOrigin: true,
         secure: false,
       },
